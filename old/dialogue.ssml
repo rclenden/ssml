@@ -1,0 +1,9 @@
+<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="ru-RU">
+  <voice name="ru-RU-SvetlanaNeural">
+    Привет! Как прошёл твой день?
+  </voice>
+  <break time="3s"/>
+  <voice name="ru-RU-DmitryNeural">
+    Привет, Света! День был отличный, спасибо.
+  </voice>
+</speak>
